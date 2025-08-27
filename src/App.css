@@ -51,7 +51,7 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background: #f9fafb;
-  color: #149f27;
+  color: #2c3e50;
   line-height: 1.6;
 }
 
@@ -63,13 +63,13 @@ body {
 
 /* Navbar fixo no topo */
 .navbar {
-  background: #0a57a4;
+  background: #34495e;
   padding: 15px 25px;
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 1;
+  z-index: 1000;
   box-shadow: 0 3px 6px rgba(0,0,0,0.1);
   display: flex;
   align-items: center;
@@ -95,7 +95,7 @@ body {
 }
 
 .menu > li > a:hover {
-  color: #149f27;
+  color: #f39c12;
 }
 
 /* Submenu */
@@ -117,8 +117,8 @@ body {
   opacity: 0;
   pointer-events: none;
   transform: translateY(10px);
-  
-  z-index: 999;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 2000;
 }
 
 /* Links do submenu */
@@ -132,7 +132,7 @@ body {
 }
 
 .submenu li a:hover {
-  background-color: #149f27;
+  background-color: #f39c12;
   color: #2c3e50;
 }
 
@@ -163,7 +163,7 @@ body {
 .submenu-btn:active {
   background: none;
   outline: none;
-  color: #149f27; /* Cor de destaque ao focar */
+  color: #f39c12; /* Cor de destaque ao focar */
 }
 
 /* Checkbox menu toggle - escondido */
@@ -201,7 +201,7 @@ main {
     position: fixed;
     top: 60px;
     right: 0;
-    background: #c29d31;
+    background: #34495e;
     height: calc(100vh - 60px);
     width: 230px;
     flex-direction: column;

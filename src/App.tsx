@@ -2,11 +2,11 @@ import { useState } from 'react';
 import './App.css';
 
 function App() {
-  // Estados para controlar quais submenus estão abertos no mobile
+  // Estados para controlar os submenus abertos no mobile
   const [produtosOpen, setProdutosOpen] = useState(false);
   const [promocoesOpen, setPromocoesOpen] = useState(false);
 
-  // Função que alterna o submenu clicado e fecha o outro (opcional)
+  // Alterna submenu clicado e fecha o outro (opcional)
   function toggleSubmenu(menu) {
     if (menu === 'produtos') {
       setProdutosOpen(!produtosOpen);
@@ -31,7 +31,6 @@ function App() {
           <li><a href="#">Início</a></li>
 
           <li className={`has-submenu ${produtosOpen ? 'open' : ''}`}>
-            {/* No mobile, o link vira botão que abre submenu */}
             <button
               onClick={(e) => {
                 e.preventDefault();
@@ -43,8 +42,8 @@ function App() {
             >
               Produtos ▾
             </button>
-
-            <ul className="submenu" id="submenu-produtos" style={{ display: produtosOpen ? 'block' : 'none' }}>
+            <ul 
+            className="submenu" id="submenu-produtos">
               <li><a href="#">Eletrônicos</a></li>
               <li><a href="#">Roupas</a></li>
               <li><a href="#">Acessórios</a></li>
@@ -64,8 +63,11 @@ function App() {
             >
               Promoções ▾
             </button>
-
-            <ul className="submenu" id="submenu-promocoes" style={{ display: promocoesOpen ? 'block' : 'none' }}>
+            <ul
+              className="submenu"
+              id="submenu-promocoes"
+              style={{ display: promocoesOpen ? 'block' : 'none' }}
+            >
               <li><a href="#">Descontos</a></li>
               <li><a href="#">Lançamentos</a></li>
               <li><a href="#">Ofertas Relâmpago</a></li>
